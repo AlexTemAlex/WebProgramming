@@ -8,11 +8,12 @@ async function cargarDetalle() {
   const contenedor = document.getElementById("detalle");
 
   contenedor.innerHTML = `
-    <h1>${data.name}</h1>
-    <img src="${data.sprites.front_default}" />
-    <p>Altura: ${data.height}</p>
-    <p>Peso: ${data.weight}</p>
-    <p>Tipos: ${data.types.map(t => t.type.name).join(", ")}</p>
+    <h2 class="text-capitalize">${data.name}</h2>
+    <img src="${data.sprites.front_default}" class="d-block mx-auto img-fluid mb-3" style="width:150px;">
+    
+    <p><strong>Altura:</strong> ${data.height}</p>
+    <p><strong>Peso:</strong> ${data.weight}</p>
+    <p><strong>Tipos:</strong> ${data.types.map(t => t.type.name).join(", ")}</p>
   `;
 }
 
